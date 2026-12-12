@@ -9,3 +9,5 @@ This is a static GitHub Pages site. Open `index.html` locally or serve the repos
 - The airfoil figure shows the [SU2 mesh](https://github.com/Superyonghan/SU2-NACA0012-Four-Cases/blob/b5073fba9bc6bcb0ad80f2f93ba48f53730f5248/mesh_NACA0012_common.su2). The portrait is from my [research group profile](https://www.rgcombustion.org/member).
 
 The layout takes inspiration from the academic homepages of [Jon Barron](https://jonbarron.info/) and [Jun-Yan Zhu](https://www.cs.cmu.edu/~junyanz/).
+
+The [CV](Yonghan-Xin-CV.pdf) is the public version. The journal list and BibTeX file contain published work. Manuscripts under review have a separate section in each language.
