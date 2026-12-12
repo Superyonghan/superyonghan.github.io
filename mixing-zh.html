@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>液滴聚并过程中的混合与放热 | Yonghan Xin</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/composition.png">
+  <link rel="alternate" hreflang="en" href="mixing.html">
+  <link rel="alternate" hreflang="zh-CN" href="mixing-zh.html">
+</head>
+<body class="data-page">
+<main>
+  <div class="toplinks"><a href="zh.html#code">← 辛永涵</a><a href="mixing.html" lang="en">English</a></div>
+  <h1>液滴聚并过程中的混合与放热</h1>
+  <p>两颗直径均为 1.45 mm 的液滴从静止接触开始聚并。在这四组 <a href="https://github.com/Superyonghan/Diffusion-control-code">Basilisk 模拟</a>中，我改变燃料液滴的初始温度，以及燃料与氧化剂的参考表面张力比。氧化剂的初始温度保持在 298 K。</p>
+  <p>每张图都在相同的初始条件下比较三个热马兰戈尼数。横坐标为无量纲时间，注意各图的纵坐标范围不同。</p>
+  <div class="plot-choice" role="group" aria-label="选择物理量">
+    <input type="radio" id="ms" name="quantity" checked><label for="ms">混合指数 <i>M</i><sub>s</sub></label>
+    <input type="radio" id="qr" name="quantity"><label for="qr">累计放热量 <i>Q</i><sub>r</sub><sup>*</sup></label>
+    <div class="plots">
+      <figure>
+        <a class="ms" href="plots/Ms-4.1.png"><img src="plots/Ms-4.1.png" alt="算例 4.1，298 K，表面张力比 1.0，混合指数" width="4800" height="3840"></a>
+        <a class="qr" href="plots/Qr-4.1.png"><img src="plots/Qr-4.1.png" alt="算例 4.1，298 K，表面张力比 1.0，无量纲累计放热量" width="4800" height="3840"></a>
+        <figcaption>
+          <a href="https://github.com/Superyonghan/Diffusion-control-code/tree/main/2Dropletcoalsence/4.1">算例 4.1</a> &nbsp; 298 K &nbsp; <i>σ</i><sub>F</sub>⁰/<i>σ</i><sub>O</sub>⁰ = 1.0 &nbsp; <a href="https://github.com/Superyonghan/Diffusion-control-code/blob/main/2Dropletcoalsence/4.1/data/MsZ_Qr.csv">[CSV]</a>
+        </figcaption>
+      </figure>
+      <figure>
+        <a class="ms" href="plots/Ms-4.2.png"><img src="plots/Ms-4.2.png" alt="算例 4.2，298 K，表面张力比 0.5，混合指数" width="4800" height="3840"></a>
+        <a class="qr" href="plots/Qr-4.2.png"><img src="plots/Qr-4.2.png" alt="算例 4.2，298 K，表面张力比 0.5，无量纲累计放热量" width="4800" height="3840"></a>
+        <figcaption>
+          <a href="https://github.com/Superyonghan/Diffusion-control-code/tree/main/2Dropletcoalsence/4.2">算例 4.2</a> &nbsp; 298 K &nbsp; <i>σ</i><sub>F</sub>⁰/<i>σ</i><sub>O</sub>⁰ = 0.5 &nbsp; <a href="https://github.com/Superyonghan/Diffusion-control-code/blob/main/2Dropletcoalsence/4.2/data/MsZ_Qr.csv">[CSV]</a>
+        </figcaption>
+      </figure>
+      <figure>
+        <a class="ms" href="plots/Ms-4.3.png"><img src="plots/Ms-4.3.png" alt="算例 4.3，318 K，表面张力比 1.0，混合指数" width="4800" height="3840"></a>
+        <a class="qr" href="plots/Qr-4.3.png"><img src="plots/Qr-4.3.png" alt="算例 4.3，318 K，表面张力比 1.0，无量纲累计放热量" width="4800" height="3840"></a>
+        <figcaption>
+          <a href="https://github.com/Superyonghan/Diffusion-control-code/tree/main/2Dropletcoalsence/4.3">算例 4.3</a> &nbsp; 318 K &nbsp; <i>σ</i><sub>F</sub>⁰/<i>σ</i><sub>O</sub>⁰ = 1.0 &nbsp; <a href="https://github.com/Superyonghan/Diffusion-control-code/blob/main/2Dropletcoalsence/4.3/data/MsZ_Qr.csv">[CSV]</a>
+        </figcaption>
+      </figure>
+      <figure>
+        <a class="ms" href="plots/Ms-4.4.png"><img src="plots/Ms-4.4.png" alt="算例 4.4，318 K，表面张力比 0.5，混合指数" width="4800" height="3840"></a>
+        <a class="qr" href="plots/Qr-4.4.png"><img src="plots/Qr-4.4.png" alt="算例 4.4，318 K，表面张力比 0.5，无量纲累计放热量" width="4800" height="3840"></a>
+        <figcaption>
+          <a href="https://github.com/Superyonghan/Diffusion-control-code/tree/main/2Dropletcoalsence/4.4">算例 4.4</a> &nbsp; 318 K &nbsp; <i>σ</i><sub>F</sub>⁰/<i>σ</i><sub>O</sub>⁰ = 0.5 &nbsp; <a href="https://github.com/Superyonghan/Diffusion-control-code/blob/main/2Dropletcoalsence/4.4/data/MsZ_Qr.csv">[CSV]</a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</main>
+<footer><a href="zh.html">辛永涵</a><a href="https://github.com/Superyonghan/Diffusion-control-code/tree/main/2Dropletcoalsence">GitHub 代码与数据</a></footer>
+</body>
+</html>

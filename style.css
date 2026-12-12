@@ -1,0 +1,105 @@
+:root {
+  color-scheme: light;
+  --link: #075b9b;
+  --rule: #ccd5db;
+  --secondary: #536272;
+  --serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", serif;
+}
+* { box-sizing: border-box; }
+body {
+  max-width: 926px;
+  margin: 0 auto;
+  padding: 56px 36px 36px;
+  background: white;
+  color: #20252b;
+  font: 16px/1.55 "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2, h3, p, ol, figure { margin: 0; }
+h1, h2 { font-family: var(--serif); font-weight: 400; color: #17202b; }
+h1 { font-size: 41px; line-height: 1.2; letter-spacing: -.9px; margin: 0 0 17px; }
+h1 span { font-size: .66em; margin-left: .35em; letter-spacing: .035em; white-space: nowrap; }
+h1 span:lang(en) { font-size: .79em; letter-spacing: -.01em; }
+h2 { font-size: 27px; line-height: 1.25; letter-spacing: -.35px; }
+h3 { font-size: 1.045em; font-weight: 600; line-height: 1.43; margin-bottom: 3px; }
+strong { font-weight: 600; }
+a { color: var(--link); text-decoration: none; text-underline-offset: .18em; }
+a:hover, a:focus-visible { color: #9b3812; text-decoration: underline; }
+a:focus-visible,select:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+header { display: flow-root; }
+.photo { float: right; width: 24%; margin: 7px 0 12px 40px; }
+img { width: 100%; height: auto; display: block; }
+.photo img { border-radius: 3px; }
+header p + p { margin-top: 12px; }
+header:lang(zh-CN) p { line-height: 1.86; }
+nav, .links { display: flex; flex-wrap: wrap; gap: 4px 0; font-size: 15px; }
+nav { margin-top: 16px; }
+nav a:not(:last-child)::after, .links a:not(:last-child)::after {
+  content: "/"; display: inline-block; margin: 0 11px; color: #9ca9b3; font-weight: normal;
+}
+section { margin-top: 36px; }
+.section-title,footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.section-title { border-bottom: 1px solid var(--rule); padding-bottom: 7px; margin-bottom: 20px; }
+.section-title > a, .bib-link { font-size: 14px; white-space: nowrap; }
+.bib-link { margin-left: 6px; }
+.papers { padding: 0; list-style: none; }
+.papers li { display: grid; grid-template-columns: 57px minmax(0,1fr); line-height: 1.5; font-size: 15.5px; }
+.papers li + li { margin-top: 21px; }
+time { color: var(--secondary); font: 17px/1.45 var(--serif); font-variant-numeric: tabular-nums; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; font: 13px/1.5 Menlo, Consolas, monospace; padding: 12px 14px; margin: 10px 0 0; background: #f6f8f9; border-left: 2px solid #9fb8cc; }
+article { display: grid; grid-template-columns: 22% minmax(0,1fr); column-gap: 26px; font-size: 15.5px; }
+article + article { margin-top: 26px; }
+.thumb { align-self: center; }
+.drops { position: relative; }
+.drops img { width: 116%; margin-left: -8%; }
+.links { margin-top: 5px; font-size: 14.5px; }
+footer { border-top: 1px solid var(--rule); margin-top: 38px; padding-top: 14px; color: var(--secondary); font-size: 13px; }
+@media (max-width: 720px) {
+  body { padding: 32px 23px; }
+  .photo { margin-left: 22px; }
+  h1 { font-size: 35px; }
+  nav a:not(:last-child)::after, .links a:not(:last-child)::after { margin: 0 8px; }
+}
+@media (max-width: 560px) {
+  body { padding: 26px 20px; }
+  h1 { font-size: 32px; margin-bottom: 15px; }
+  h1 span { display: block; margin: 5px 0 0; }
+  h2 { font-size: 24px; }
+  .photo { width: 29%; margin: 0 0 7px 14px; }
+  nav a:first-child { flex-basis: 100%; }
+  nav a:first-child::after { display: none; }
+  section { margin-top: 30px; }
+  .papers li { display: block; }
+  time { display: block; margin-bottom: 4px; font-size: 15px; }
+  .section-title { margin-bottom: 15px; }
+  .section-title > a { font-size: 13px; }
+  article { display: block; }
+  .thumb { display: block; width: min(67%,220px); margin: 0 auto 14px; }
+}
+@media print {
+  body { padding: 0; font-size: 11pt; }
+  nav a:last-child, .bib-link, pre, .section-title a, footer { display: none; }
+  li, article { break-inside: avoid; }
+  a { color: #17202b; }
+}
+
+/* Companion page for the four droplet simulations. */
+.toplinks { display: flex; justify-content: space-between; font-size: 15px; margin-bottom: 24px; }
+.data-page h1 { font-size: clamp(28px, 4.4vw, 34px); letter-spacing: -.5px; }
+.data-page p + p { margin-top: 10px; }
+.plot-choice { margin-top: 22px; font-size: 15px; }
+.plot-choice input { accent-color: var(--link); margin: 0 6px 0 0; }
+.plot-choice label { display: inline-block; margin-right: 20px; cursor: pointer; }
+.plots { margin-top: 10px; padding-top: 22px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 30px; }
+#ms:checked ~ .plots .qr, #qr:checked ~ .plots .ms { display: none; }
+figcaption { text-align: center; font-size: 15px; margin-top: 5px; }
+@media (max-width: 640px) {
+  .plots { grid-template-columns: 1fr; }
+  .plot-choice label { font-size: 14px; margin-right: 5px; }
+}
+.papers h3 { text-wrap: balance; }
+@media (max-width: 560px) {
+  header p:first-of-type { clear: both; padding-top: 4px; }
+  .plot-choice { display: grid; grid-template-columns: min-content 1fr; align-items: center; row-gap: 4px; }
+  .plots { grid-column: 1 / -1; }
+}
