@@ -27,7 +27,8 @@
       {% if zh %}{% assign title = album.zh %}{% assign artist = album.artist %}{% else %}{% assign title = album.en %}{% assign artist = album.artist_en %}{% endif %}
       <li id="{{ album.id }}">
         <a class="sleeve" href="{{ album.url | escape }}" aria-label="{{ artist | escape }} · {{ title | escape }} · Apple Music">
-          <img src="/images/albums/{{ album.id }}.jpg" alt="{{ title | escape }}" width="400" height="400">
+          {% assign local_artwork = album.id | prepend: "/images/albums/" | append: ".jpg" %}
+          <img src="{{ album.artwork | default: local_artwork | escape }}" alt="{{ title | escape }}" width="400" height="400"{% if album.artwork %} referrerpolicy="no-referrer" loading="lazy"{% endif %}>
           <strong>{{ title | escape }}</strong>
         </a>
         <div class="credit">{{ artist | escape }} <span>·</span> {{ album.year }}</div>
