@@ -18,10 +18,31 @@
     "url": ""
   },
   {
+    "id": "pope",
+    "title": "Turbulent Flows",
+    "credit": "Stephen B. Pope",
+    "url": "https://www.cambridge.org/core/books/turbulent-flows/69322053C06F73F7EB7124915F9256BD",
+    "cover": "/images/books/pope.jpg"
+  },
+  {
+    "id": "barenblatt",
+    "title": "Scaling, Self-Similarity, and Intermediate Asymptotics",
+    "credit": "G. I. Barenblatt",
+    "url": "https://www.cambridge.org/core/books/scaling-selfsimilarity-and-intermediate-asymptotics/3B56096C3B7E822794C81B51F7370B82",
+    "cover": "/images/books/barenblatt.png"
+  },
+  {
     "id": "chandrasekhar",
     "title": "Hydrodynamic and Hydromagnetic Stability",
     "credit": "S. Chandrasekhar",
     "url": "https://books.google.com/books?id=Mg3CAgAAQBAJ"
+  },
+  {
+    "id": "de-gennes",
+    "title": "Capillarity and Wetting Phenomena: Drops, Bubbles, Pearls, Waves",
+    "credit": "Pierre-Gilles de Gennes, Françoise Brochard-Wyart & David Quéré",
+    "url": "https://link.springer.com/book/10.1007/978-0-387-21656-0",
+    "cover": "/images/books/de-gennes.png"
   },
   {
     "id": "prosperetti",

@@ -62,7 +62,7 @@
             {% for item in site.data[kind] %}
             <li id="{{ item.id }}">
               {% if item.url != '' %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}
-              <p>{{ item.credit | escape }}</p>
+              <p>{{ item.credit | escape }}{% if item.cover %} · <a class="book-cover" href="{{ item.cover | escape }}" aria-label="{{ item.title | escape }} · {% if zh %}封面{% else %}Cover{% endif %}">{% if zh %}封面{% else %}Cover{% endif %}</a>{% endif %}</p>
               {% for note in items %}{% if note.subject == item.id %}
               <a class="review" href="{{ note.url | escape }}">{{ note.title | escape }}</a>
               {% endif %}{% endfor %}
