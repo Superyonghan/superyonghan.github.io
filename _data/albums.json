@@ -1,0 +1,65 @@
+[
+  {
+    "id": "after-rain",
+    "zh": "在雨后醒来",
+    "en": "在雨后醒来",
+    "artist": "Asen",
+    "artist_en": "Asen",
+    "year": 2025,
+    "url": "https://music.apple.com/us/album/%E5%9C%A8%E9%9B%A8%E5%90%8E%E9%86%92%E6%9D%A5/1845141403"
+  },
+  {
+    "id": "small-town",
+    "zh": "Life After Small Town",
+    "en": "Life After Small Town",
+    "artist": "Asen",
+    "artist_en": "Asen",
+    "year": 2024,
+    "url": "https://music.apple.com/us/album/life-after-small-town/1750447544"
+  },
+  {
+    "id": "jay",
+    "zh": "Jay",
+    "en": "Jay",
+    "artist": "周杰伦",
+    "artist_en": "Jay Chou",
+    "year": 2000,
+    "url": "https://music.apple.com/us/album/%E6%9D%B0%E5%80%AB/1721459212"
+  },
+  {
+    "id": "fantasy",
+    "zh": "范特西",
+    "en": "Fantasy",
+    "artist": "周杰伦",
+    "artist_en": "Jay Chou",
+    "year": 2001,
+    "url": "https://music.apple.com/us/album/%E8%8C%83%E7%89%B9%E8%A5%BF/1721454234"
+  },
+  {
+    "id": "david-tao",
+    "zh": "陶喆",
+    "en": "David Tao",
+    "artist": "陶喆",
+    "artist_en": "David Tao",
+    "year": 1997,
+    "url": "https://music.apple.com/us/album/%E9%99%B6%E5%96%86%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/1416149926"
+  },
+  {
+    "id": "im-ok",
+    "zh": "I’m O.K.",
+    "en": "I’m O.K.",
+    "artist": "陶喆",
+    "artist_en": "David Tao",
+    "year": 1999,
+    "url": "https://music.apple.com/us/album/im-o-k/905206471"
+  },
+  {
+    "id": "college-dropout",
+    "zh": "The College Dropout",
+    "en": "The College Dropout",
+    "artist": "Kanye West",
+    "artist_en": "Kanye West",
+    "year": 2004,
+    "url": "https://music.apple.com/us/album/the-college-dropout/1437467864"
+  }
+]

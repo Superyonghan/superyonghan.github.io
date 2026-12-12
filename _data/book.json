@@ -1,0 +1,80 @@
+[
+  {
+    "id": "zhuang",
+    "title": "流体力学",
+    "credit": "庄礼贤、尹协远、马晖扬 · 中国科学技术大学出版社",
+    "url": ""
+  },
+  {
+    "id": "batchelor",
+    "title": "An Introduction to Fluid Dynamics",
+    "credit": "G. K. Batchelor",
+    "url": "https://www.cambridge.org/core/books/an-introduction-to-fluid-dynamics/18AA1576B9C579CE25621E80F9266993"
+  },
+  {
+    "id": "chandrasekhar",
+    "title": "Hydrodynamic and Hydromagnetic Stability",
+    "credit": "S. Chandrasekhar",
+    "url": "https://books.google.com/books?id=Mg3CAgAAQBAJ"
+  },
+  {
+    "id": "prosperetti",
+    "title": "Computational Methods for Multiphase Flow",
+    "credit": "Andrea Prosperetti & Grétar Tryggvason (eds.)",
+    "url": "https://www.cambridge.org/core/books/computational-methods-for-multiphase-flow/B2BD97E62BA30AA80779E5E54B47A5B4"
+  },
+  {
+    "id": "gross",
+    "title": "Engineering Mechanics 2: Mechanics of Materials",
+    "credit": "Dietmar Gross, Werner Hauger, Jörg Schröder, Wolfgang A. Wall & Javier Bonet · 2nd ed.",
+    "url": "https://doi.org/10.1007/978-3-662-56272-7"
+  },
+  {
+    "id": "williams",
+    "title": "Combustion Theory",
+    "credit": "Forman A. Williams",
+    "url": "https://www.routledge.com/Combustion-Theory/Williams/p/book/9780201407778"
+  },
+  {
+    "id": "law",
+    "title": "Combustion Physics",
+    "credit": "Chung K. Law",
+    "url": "https://www.cambridge.org/core/books/combustion-physics/8259DA7A712262E03DD72C365F89F32E"
+  },
+  {
+    "id": "poinsot",
+    "title": "Theoretical and Numerical Combustion",
+    "credit": "Thierry Poinsot & Denis Veynante",
+    "url": "https://books.google.com/books?id=cqFDkeVABYoC"
+  },
+  {
+    "id": "bird",
+    "title": "Transport Phenomena",
+    "credit": "R. Byron Bird, Warren E. Stewart & Edwin N. Lightfoot",
+    "url": "https://www.wiley.com/en-gb/shop/general-introductory-chemical-engineering/transport-phenomena-revised-2nd-edition-p-9780470115398"
+  },
+  {
+    "id": "vector",
+    "title": "Vector Calculus",
+    "credit": "P. C. Matthews",
+    "url": "https://doi.org/10.1007/978-1-4471-0597-8"
+  },
+  {
+    "id": "princeton",
+    "title": "普林斯顿数学指南",
+    "credit": "Timothy Gowers (ed.) · The Princeton Companion to Mathematics",
+    "url": "https://press.princeton.edu/books/hardcover/9780691118802/the-princeton-companion-to-mathematics"
+  },
+  {
+    "id": "popper",
+    "title": "科学发现的逻辑",
+    "credit": "K. R. 波普尔 · 科学出版社，1986",
+    "url": ""
+  },
+  {
+    "id": "feibelman",
+    "title": "A PhD Is Not Enough!",
+    "credit": "Peter J. Feibelman",
+    "url": "https://www.hachettebookgroup.com/titles/peter-j-feibelman/a-phd-is-not-enough/9780465025336/"
+  }
+]

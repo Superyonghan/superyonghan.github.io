@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | Yonghan Xin</title>
+  <link rel="alternate" hreflang="en" href="/albums/">
+  <link rel="alternate" hreflang="zh-CN" href="/albums/zh.html">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/notes/notes.css">
+  <link rel="icon" href="/images/composition.png">
+</head>
+<body class="notebook music">
+  {% assign zh = false %}{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% endif %}
+  <main>
+    <div class="toplinks">
+      {% if zh %}<a href="/zh.html">← 辛永涵</a><a href="/notes/zh.html">笔记与书单</a><a href="/albums/" lang="en">English</a>
+      {% else %}<a href="/">← Yonghan Xin</a><a href="/notes/">Notes</a><a href="/albums/zh.html" lang="zh-CN">中文</a>{% endif %}
+    </div>
+    <div class="title-row">
+      <h1>{{ page.title }}</h1>
+      <a href="/notes/write.html?lang={{ page.lang }}&amp;kind=review">{% if zh %}写乐评{% else %}Write a review{% endif %}</a>
+    </div>
+    {% assign reviews = site.notes | where: 'kind', 'review' | sort: 'recorded' | reverse %}
+    <ul class="records">
+      {% for album in site.data.albums %}
+      {% if zh %}{% assign title = album.zh %}{% assign artist = album.artist %}{% else %}{% assign title = album.en %}{% assign artist = album.artist_en %}{% endif %}
+      <li id="{{ album.id }}">
+        <a class="sleeve" href="{{ album.url | escape }}" aria-label="{{ artist | escape }} · {{ title | escape }} · Apple Music">
+          <img src="/images/albums/{{ album.id }}.jpg" alt="{{ title | escape }}" width="400" height="400">
+          <strong>{{ title | escape }}</strong>
+        </a>
+        <div class="credit">{{ artist | escape }} <span>·</span> {{ album.year }}</div>
+        {% for review in reviews %}{% if review.subject == album.id %}
+        <a class="review" href="{{ review.url | escape }}">{{ review.title | escape }}</a>
+        {% endif %}{% endfor %}
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="quiet">{% if zh %}专辑封面来自 Apple Music，点击封面即可收听。{% else %}Cover art via Apple Music. Select a cover to listen.{% endif %}</p>
+  </main>
+  <footer><a href="{% if zh %}/zh.html{% else %}/{% endif %}">Yonghan Xin · 辛永涵</a><a href="https://github.com/Superyonghan">GitHub</a></footer>
+</body>
+</html>

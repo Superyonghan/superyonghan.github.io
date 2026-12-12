@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="{{ page.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>{{ page.title | escape }} | Yonghan Xin</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/notes/notes.css">
+  <link rel="icon" href="/images/composition.png">
+</head>
+<body class="notebook">
+  <main>
+    {% assign zh = false %}{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% endif %}
+    {% if page.kind == 'review' %}
+      {% assign subject = site.data.albums | where: 'id', page.subject | first %}
+      <div class="toplinks"><a href="/albums/{% if zh %}zh.html{% endif %}#{{ page.subject | escape }}">← {% if zh %}专辑{% else %}Albums{% endif %}</a><a href="/">Yonghan Xin</a></div>
+      {% if subject %}<a class="review-cover" href="{{ subject.url | escape }}"><img width="400" height="400" src="/images/albums/{{ subject.id }}.jpg" alt="{{ subject.zh | escape }}"></a>
+      <p class="review-credit"><a href="{{ subject.url | escape }}">{% if zh %}{{ subject.artist | escape }} · {{ subject.zh | escape }}{% else %}{{ subject.artist_en | escape }} · {{ subject.en | escape }}{% endif %}</a> · {{ subject.year }}</p>{% endif %}
+    {% else %}
+      <div class="toplinks"><a href="/notes/{% if zh %}zh.html{% endif %}#{{ page.subject | default: page.kind | escape }}">← {% if zh %}笔记与书单{% else %}Notes and reading{% endif %}</a><a href="/">Yonghan Xin</a></div>
+      {% if page.subject %}
+      {% assign group = page.kind %}
+      {% assign subject = site.data[group] | where: 'id', page.subject | first %}
+      <p class="review-credit">{% if subject.url != '' %}<a href="{{ subject.url | escape }}">{{ subject.title | escape }}</a>{% else %}{{ subject.title | escape }}{% endif %} · {{ subject.credit | escape }}</p>
+      {% endif %}
+    {% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    <p class="quiet">{{ page.recorded | escape }}{% if page.byline and page.byline != '' %} · {{ page.byline | escape }}{% endif %}</p>
+    {% assign scheme = page.reference | slice: 0, 8 %}
+    {% if scheme == 'https://' %}<p><a href="{{ page.reference | escape }}">{% if page.lang == 'zh-CN' %}原文链接{% else %}Source{% endif %}</a></p>{% endif %}
+    <div class="prose">{{ content }}</div>
+  </main>
+  <footer><a href="/notes/">Notes</a><a href="/notes/zh.html">笔记与书单</a></footer>
+</body>
+</html>

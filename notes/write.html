@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的草稿 · Yonghan Xin</title>
+  <link rel="icon" href="../images/composition.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="notes.css">
+  <link rel="stylesheet" href="write.css">
+  <script src="vendor/markdown-it.min.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="write.js" defer></script>
+</head>
+<body class="desk">
+  <div class="toplinks">
+    <a id="back" href="zh.html" data-en="← Notes and reading">← 笔记与书单</a>
+    <a id="lang" href="?lang=en" data-en="中文">English</a>
+  </div>
+  <div class="title-row">
+    <h1 data-en="My drafts">我的草稿</h1>
+    <div class="tools">
+      <button id="backup" data-en="Back up all">备份全部</button>
+      <button id="restore" data-en="Import">导入</button>
+      <input id="file" type="file" accept=".md,.json" hidden>
+    </div>
+  </div>
+  <p class="quiet" data-en="Saved only in this browser. Clearing site data removes drafts. Export a backup before switching devices.">仅保存在当前浏览器。清除网站数据会丢失草稿，换设备前请先备份。</p>
+  <noscript>请启用 JavaScript 以使用本地草稿。 Enable JavaScript to use local drafts.</noscript>
+  <p class="warning" id="error" role="alert" hidden></p>
+  <div class="workspace">
+    <aside>
+      <button type="button" id="new" class="primary" data-en="+ New note">＋ 新建笔记</button>
+      <input type="search" id="search" placeholder="搜索我的草稿" aria-label="搜索我的草稿">
+      <select id="filter" aria-label="筛选分类"><option value="" data-en="All drafts">全部草稿</option></select>
+      <ul id="drafts"></ul>
+    </aside>
+    <main>
+      <div class="fields">
+        <label><span data-en="Category">分类</span><select id="kind"></select></label>
+        <label><span data-en="Date">日期</span><input id="day" type="date" min="1000-01-01" max="9999-12-31"></label>
+      </div>
+      <label id="association" hidden>
+        <span id="associated-label">关联条目</span>
+        <select id="subject"></select>
+      </label>
+      <input id="title" type="text" maxlength="250" aria-label="标题" autocomplete="off">
+      <div id="citation" hidden>
+        <input id="byline" type="text" aria-label="文献信息" autocomplete="off">
+        <input id="reference" type="url" aria-label="原文链接" autocomplete="off">
+      </div>
+      <div class="format-bar">
+        <div>
+          <button id="edit" aria-pressed="true" data-en="Write">编辑</button>
+          <button id="preview" aria-pressed="false" data-en="Preview">预览</button>
+        </div>
+        <span id="saved" role="status"></span>
+      </div>
+      <textarea id="body" aria-label="正文" spellcheck="false" autocomplete="off"></textarea>
+      <div id="rendered" class="prose" hidden></div>
+      <div class="actions">
+        <button id="remove" data-en="Delete" hidden>删除</button>
+        <button id="export" data-en="Export Markdown">导出 Markdown</button>
+        <button id="publish" class="primary" data-en="Publish via GitHub…">通过 GitHub 发布…</button>
+      </div>
+    </main>
+  </div>
+  <dialog id="confirm" aria-labelledby="confirm-title">
+    <h2 id="confirm-title" data-en="Publish one entry">公开这一篇</h2>
+    <p data-en="Check the full text below. Only this entry is prepared. Committing it to the public repository makes it public, including in Git history.">请核对下面的完整内容。这里只准备当前一篇，提交到公开仓库后，内容会公开并保留在 Git 历史中。</p>
+    <textarea id="source" aria-label="准备公开的 Markdown" readonly></textarea>
+    <p class="quiet" data-en="Copy the Markdown, open GitHub, paste it in the file, then choose Commit changes. To revise a published entry, replace the contents of its existing file.">复制 Markdown，打开 GitHub 后粘贴到文件中，点 Commit changes 提交。若已发布过，请更新原文件。</p>
+    <div id="filename"></div>
+    <div class="tools">
+      <button id="cancel" data-en="Close">关闭</button>
+      <button id="copy" class="primary" data-en="Copy Markdown">复制 Markdown</button>
+      <a id="create" target="_blank" rel="noopener noreferrer" data-en="New file ↗">新建文件 ↗</a>
+      <a id="update" target="_blank" rel="noopener noreferrer" data-en="Edit existing ↗">更新原文件 ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

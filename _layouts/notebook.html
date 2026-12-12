@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | Yonghan Xin</title>
+  <link rel="alternate" hreflang="en" href="/notes/">
+  <link rel="alternate" hreflang="zh-CN" href="/notes/zh.html">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/notes/notes.css">
+  <link rel="icon" href="/images/composition.png">
+</head>
+<body class="notebook">
+  {% assign zh = false %}{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% endif %}
+  <main>
+    <div class="toplinks">
+      {% if zh %}<a href="/zh.html">← 辛永涵</a><a href="/albums/zh.html">专辑</a><a href="/notes/" lang="en">English</a>
+      {% else %}<a href="/">← Yonghan Xin</a><a href="/albums/">Albums</a><a href="/notes/zh.html" lang="zh-CN">中文</a>{% endif %}
+    </div>
+    <div class="title-row">
+      <h1>{{ page.title }}</h1>
+      <a class="write" href="write.html?lang={{ page.lang }}">{% if zh %}写笔记{% else %}Write a note{% endif %}</a>
+    </div>
+    <div class="jump">
+      {% if zh %}<a href="#research">研究笔记</a><a href="#book">管用的书</a><a href="#paper">经典文章</a>
+      {% else %}<a href="#research">Research notes</a><a href="#book">Useful books</a><a href="#paper">Classic papers</a>{% endif %}
+    </div>
+    {% assign entries = site.notes | sort: 'recorded' | reverse %}
+    {% assign types = "idea,progress,book,paper" | split: "," %}
+    {% if zh %}
+      {% assign headings = "研究想法,工作进度,管用的书,经典文章" | split: "," %}
+    {% else %}
+      {% assign headings = "Ideas,Work in progress,Useful books,Classic papers" | split: "," %}
+    {% endif %}
+    {% for kind in types %}
+      {% if forloop.index == 1 %}
+      <section id="research">
+        <div class="section-title">
+          <h2>{% if zh %}研究笔记{% else %}Research notes{% endif %}</h2>
+          <a href="write.html?lang={{ page.lang }}">{% if zh %}本机草稿{% else %}Local drafts{% endif %}</a>
+        </div>
+      {% endif %}
+      {% if forloop.index == 3 %}
+      <section id="reading">
+        <div class="section-title"><h2>{% if zh %}博士阶段书单{% else %}PhD reading list{% endif %}</h2></div>
+      {% endif %}
+      {% assign items = entries | where: 'kind', kind %}
+      <div class="shelf" id="{{ kind }}">
+        <h3>{{ headings[forloop.index0] }}</h3>
+        <ul>
+          {% for note in items %}
+          {% unless note.subject %}
+          <li><a href="{{ note.url | escape }}" lang="{{ note.lang | escape }}">{{ note.title | escape }}</a>
+            {% if note.byline and note.byline != '' %}<p>{{ note.byline | escape }}</p>{% endif %}
+            <small>{{ note.recorded | escape }}</small>
+          </li>
+          {% endunless %}
+          {% endfor %}
+          {% if kind == 'idea' or kind == 'progress' %}
+            {% if items.size == 0 %}<li class="quiet">{% if zh %}暂无公开笔记{% else %}No public notes yet{% endif %}</li>{% endif %}
+          {% else %}
+            {% for item in site.data[kind] %}
+            <li id="{{ item.id }}">
+              {% if item.url != '' %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}
+              <p>{{ item.credit | escape }}</p>
+              {% for note in items %}{% if note.subject == item.id %}
+              <a class="review" href="{{ note.url | escape }}">{{ note.title | escape }}</a>
+              {% endif %}{% endfor %}
+            </li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+      </div>
+      {% if forloop.index == 2 or forloop.index == 4 %}</section>{% endif %}
+    {% endfor %}
+  </main>
+  <footer><a href="{% if zh %}/zh.html{% else %}/{% endif %}">Yonghan Xin · 辛永涵</a><a href="https://github.com/Superyonghan">GitHub</a></footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+title: Yonghan Xin
+url: https://superyonghan.github.io
+timezone: Asia/Hong_Kong
+markdown: kramdown
+theme: null
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
+defaults:
+  - scope:
+      path: ""
+      type: notes
+    values:
+      layout: note
+      lang: zh-CN
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

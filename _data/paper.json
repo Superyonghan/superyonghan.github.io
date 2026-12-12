@@ -1,0 +1,38 @@
+[
+  {
+    "id": "multiphase",
+    "title": "Numerical methods for multiphase flows",
+    "credit": "M. Garcia-Villalba et al. · International Journal of Multiphase Flow 191, 105285 (2025)",
+    "url": "https://doi.org/10.1016/j.ijmultiphaseflow.2025.105285"
+  },
+  {
+    "id": "inertia",
+    "title": "动态惯性力作用下球形油滴二次破碎分析",
+    "credit": "吴清、黎一锴、康宁、张鹏 · 内燃机学报 37 (6)，2019",
+    "url": "https://doi.org/10.16236/j.cnki.nrjxb.201906073"
+  },
+  {
+    "id": "faraday",
+    "title": "Linear analysis on the interfacial instability of a spherical liquid droplet subject to a radial vibration",
+    "credit": "Y. Li, P. Zhang & N. Kang · Physics of Fluids 30, 102104 (2018)",
+    "url": "https://doi.org/10.1063/1.5050517"
+  },
+  {
+    "id": "crab",
+    "title": "Detonative Propagation and Accelerative Expansion of the Crab Nebula Shock Front",
+    "credit": "Y. Gao & C. K. Law · Physical Review Letters 107, 171102 (2011)",
+    "url": "https://doi.org/10.1103/PhysRevLett.107.171102"
+  },
+  {
+    "id": "velocity",
+    "title": "The venerable 1/7th power law turbulent velocity profile: a classical nonlinear boundary value problem solution and its relationship to stochastic processes",
+    "credit": "L. J. De Chant · Applied Mathematics and Computation 161, 463–474 (2005)",
+    "url": "https://doi.org/10.1016/j.amc.2003.12.109"
+  },
+  {
+    "id": "rayleigh-taylor",
+    "title": "超音速气流中加速液滴的 Rayleigh–Taylor 不稳定性",
+    "credit": "张鹏 · 中国科学院力学研究所，硕士学位论文，2003",
+    "url": ""
+  }
+]
